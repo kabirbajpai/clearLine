@@ -1,5 +1,5 @@
 {
-  "name": "frontend",
+  "name": "pulsemeet-frontend",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
@@ -30,6 +30,11 @@
       "react-app",
       "react-app/jest"
     ]
+  },
+  "jest": {
+    "moduleNameMapper": {
+      "^axios$": "axios/dist/node/axios.cjs"
+    }
   },
   "browserslist": {
     "production": [
