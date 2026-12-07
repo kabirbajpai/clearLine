@@ -39,7 +39,7 @@ function HomeComponent() {
             <div className="navBar">
                 <Box sx={{ display: "flex", alignItems: "center", gap: 1.5 }}>
                     <Typography variant="h6" fontWeight={700}>
-                        PulseMeet
+                        ClearLine
                     </Typography>
                     {userData?.name && (
                         <Typography variant="body2" sx={{ color: "#94a3b8" }}>
@@ -117,7 +117,7 @@ function HomeComponent() {
                 </div>
 
                 <div className="rightPanel">
-                    <img src="/logo3.png" alt="PulseMeet workspace illustration" />
+                    <img src="/logo3.png" alt="ClearLine workspace illustration" />
                 </div>
             </div>
         </>

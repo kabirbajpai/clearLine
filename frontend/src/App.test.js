@@ -2,9 +2,9 @@ import { render, screen } from "@testing-library/react";
 import App from "./App";
 import { generateMeetingCode, normalizeRoomCode } from "./utils/meetingCode";
 
-test("renders PulseMeet landing page", () => {
+test("renders ClearLine landing page", () => {
     render(<App />);
-    expect(screen.getByText(/PulseMeet/i)).toBeInTheDocument();
+    expect(screen.getByText(/ClearLine/i)).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /Get Started/i })).toBeInTheDocument();
     expect(screen.getByRole("button", { name: /Join as Guest/i })).toBeInTheDocument();
 });

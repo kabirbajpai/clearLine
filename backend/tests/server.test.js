@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { after, before, describe, it } from "node:test";
 import jwt from "jsonwebtoken";
 import { io as createClient } from "socket.io-client";
-import { createApp } from "../src/app.js";
+import { createApp, parseAllowedOrigins } from "../src/app.js";
 import { getJwtSecret } from "../src/middleware/auth.middleware.js";
 
 const connectSocket = (url) =>
@@ -23,7 +23,7 @@ const waitForEvent = (socket, event, timeoutMs = 3000) =>
         });
     });
 
-describe("PulseMeet Backend API & Signaling", () => {
+describe("ClearLine Backend API & Signaling", () => {
     let server;
     let io;
     let baseUrl;
@@ -42,11 +42,22 @@ describe("PulseMeet Backend API & Signaling", () => {
         await new Promise((resolve) => server.close(resolve));
     });
 
-    it("returns health status", async () => {
+    it("returns service info on / and health status on /health", async () => {
+        const rootRes = await fetch(`${baseUrl}/`);
+        assert.equal(rootRes.status, 200);
+        const rootBody = await rootRes.json();
+        assert.equal(rootBody.service, "ClearLine API");
+        assert.equal(rootBody.status, "ok");
+
         const res = await fetch(`${baseUrl}/health`);
         assert.equal(res.status, 200);
         const body = await res.json();
         assert.equal(body.status, "ok");
+
+        assert.deepEqual(
+            parseAllowedOrigins("https://clearline-1-f2ky.onrender.com/"),
+            ["https://clearline-1-f2ky.onrender.com"]
+        );
     });
 
     it("validates registration payloads", async () => {

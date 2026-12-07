@@ -1,4 +1,10 @@
-const server = process.env.REACT_APP_API_URL || "http://localhost:8000";
+const DEFAULT_PROD_API_URL = "https://clearline-jc9e.onrender.com";
+
+const rawServer =
+    process.env.REACT_APP_API_URL ||
+    (process.env.NODE_ENV === "production" ? DEFAULT_PROD_API_URL : "http://localhost:8000");
+
+const server = rawServer.trim().replace(/\/+$/, "");
 
 export const getIceServers = () => {
     const iceServers = [

@@ -962,7 +962,7 @@ export default function VideoMeetComponent() {
             <div className={styles.meetTopBar}>
                 <Box sx={{ display: "flex", alignItems: "center", gap: 1.5 }}>
                     <Typography variant="subtitle1" fontWeight={700}>
-                        PulseMeet
+                        ClearLine
                     </Typography>
                     <Chip
                         size="small"

@@ -20,7 +20,7 @@ export default function LandingPage() {
         >
             <nav>
                 <div className="navHeader">
-                    <h2>PulseMeet</h2>
+                    <h2>ClearLine</h2>
                 </div>
                 <div className="navlist">
                     <button type="button" className="navAction" onClick={handleGuestStart}>
@@ -64,7 +64,7 @@ export default function LandingPage() {
                 </div>
 
                 <div className="landingHeroMedia">
-                    <img src="/mobile.png" alt="PulseMeet video call preview" />
+                    <img src="/mobile.png" alt="ClearLine video call preview" />
                 </div>
             </main>
         </div>

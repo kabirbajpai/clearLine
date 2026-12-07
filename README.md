@@ -1,6 +1,9 @@
-# PulseMeet — Real-Time WebRTC Video Conferencing
+# ClearLine — Real-Time WebRTC Video Conferencing
 
-PulseMeet is a full-stack real-time video conferencing web application built with **React**, **WebRTC**, **Socket.IO**, **Express**, and **MongoDB**. It enables multi-peer video/audio calls, screen sharing, peer-to-peer file transfers over `RTCDataChannel`, active speaker detection, live WebRTC telemetry, and host room moderation.
+**Live App:** https://clearline-1-f2ky.onrender.com  
+**Signaling & Auth API:** https://clearline-jc9e.onrender.com
+
+ClearLine is a full-stack real-time video conferencing web application built with **React**, **WebRTC**, **Socket.IO**, **Express**, and **MongoDB**. It enables multi-peer video/audio calls, screen sharing, peer-to-peer file transfers over `RTCDataChannel`, active speaker detection, live WebRTC telemetry, and host room moderation.
 
 ---
 

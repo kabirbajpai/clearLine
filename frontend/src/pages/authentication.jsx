@@ -81,7 +81,7 @@ export default function Authentication() {
                     }}
                 >
                     <Typography variant="h3" fontWeight={800} gutterBottom>
-                        PulseMeet
+                        ClearLine
                     </Typography>
                     <Typography variant="h6" sx={{ color: "#cbd5e1", maxWidth: 480 }}>
                         Encrypted JWT authentication, WebRTC peer-to-peer media, screen sharing,
